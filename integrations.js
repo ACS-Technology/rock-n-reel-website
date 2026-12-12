@@ -20,5 +20,7 @@ if (isProduction) {
     document.head.append(kit);
   }
 } else {
+  const previewNotice = document.getElementById("signup-status");
+  if (previewNotice) previewNotice.hidden = false;
   document.querySelector(".signup-form")?.addEventListener("submit", event => event.preventDefault());
 }

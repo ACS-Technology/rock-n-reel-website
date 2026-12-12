@@ -1,0 +1,171 @@
+.lake-review .invention .full figcaption {
+  background: var(--cream);
+  border-top: 1px solid var(--ink);
+}
+.lake-review .invention .full figcaption span {
+  color: var(--ink);
+}
+.lake-review .invention .detail-grid .photo-slot {
+  aspect-ratio: 1;
+}
+.lake-review .invention .detail-grid .photo-slot img {
+  object-fit: cover;
+  object-position: center;
+}
+.lake-review .invention .detail-grid .reel-photo img {
+  object-position: center bottom;
+}
+.lake-review .invention .detail-grid .mount-photo img {
+  object-position: center top;
+}
+.rig-pin-label {
+  position: absolute;
+  left: calc(100% + 7px);
+  width: max-content;
+  padding: 2px 4px;
+  border-radius: 3px;
+  background: #fff7e7;
+  font-size: clamp(.68rem, 1.35vw, .88rem);
+  font-weight: 800;
+}
+.rig-pins a:nth-of-type(2) .rig-pin-label {
+  bottom: calc(100% + 4px);
+  left: auto;
+  right: -7px;
+}
+.rig-mobile-key {
+  display: none;
+}
+@media (max-width: 600px) {
+  .rig-pin-label {
+    display: none;
+  }
+  .rig-mobile-key {
+    display: grid;
+    gap: 5px;
+    padding: 8px 15px;
+    border-top: 1px solid var(--ink);
+    font-size: .78rem;
+  }
+  .rig-mobile-key b {
+    margin-right: 4px;
+  }
+}
+.build-feature .build-photo-gallery {
+  display: grid;
+  gap: 10px;
+  width: min(100%, 420px);
+  justify-self: center;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+  box-shadow: none;
+}
+.build-photo-gallery .photo-featured,
+.build-review .rig {
+  border: var(--border);
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.build-review .rig {
+  max-width: 350px;
+  justify-self: center;
+}
+.build-photo-gallery .photo-featured, .rig .photo-featured {
+  display: block;
+  cursor: zoom-in;
+}
+.build-review .rig img {
+  height: auto;
+  aspect-ratio: auto;
+}
+.build-photo-gallery .photo-featured img {
+  width: 100%;
+  height: auto;
+}
+.build-photo-gallery a:focus-visible, .rig .photo-featured:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: -5px;
+}
+.photo-thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.photo-thumbs[hidden] {
+  display: none;
+}
+.photo-thumb {
+  width: 58px;
+  height: 58px;
+  padding: 0;
+  overflow: hidden;
+  border: 2px solid var(--ink);
+  border-radius: 5px;
+  background: var(--cream);
+  cursor: pointer;
+}
+.build-feature .photo-thumb img {
+  height: 100%;
+  object-fit: cover;
+}
+.photo-thumb[aria-pressed="true"] {
+  box-shadow: 0 0 0 2px var(--cream), 0 0 0 4px var(--ink);
+}
+.photo-thumb:focus-visible {
+  outline: 3px dashed var(--ink);
+  outline-offset: 3px;
+}
+.photo-lightbox {
+  box-sizing: border-box;
+  width: min(94vw, 860px);
+  max-height: 94dvh;
+  padding: clamp(8px, 2vw, 18px);
+  border: var(--border);
+  border-radius: 9px;
+  box-shadow: var(--shadow);
+  background: var(--cream);
+  color: var(--ink);
+}
+.photo-lightbox::backdrop {
+  background: rgb(23 23 23 / 86%);
+}
+.photo-lightbox form {
+  display: flex;
+  justify-content: end;
+  margin-bottom: 8px;
+}
+.photo-lightbox img {
+  display: block;
+  width: 100%;
+  height: min(60dvh, 720px);
+  object-fit: contain;
+}
+.photo-caption {
+  margin: 8px 0;
+  text-align: center;
+}
+.photo-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+.photo-controls[hidden] {
+  display: none;
+}
+.photo-lightbox button {
+  min-height: 44px;
+  padding: 4px 12px;
+  border: 2px solid var(--ink);
+  border-radius: 4px;
+  background: var(--yellow);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+body:has(.photo-lightbox[open]) {
+  overflow: hidden;
+}
