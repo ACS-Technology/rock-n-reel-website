@@ -404,6 +404,16 @@ footer .brand i{color:#ff6957}
 .rig-pins a:nth-of-type(2) {left:79.8%;top:51%}
 .rig-pins a:nth-of-type(3) {left:15.8%;top:70.8%}
 .invention .full {margin-bottom:24px}
+.utility-page {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+.utility-page main {
+  flex: 1;
+  display: grid;
+}
+.utility-opener .button { margin-top: 20px; }
 @media(max-width:900px) {
  .build-review .check-card dl {grid-template-columns:1fr 1fr}
  .check-card dl>div:last-child {grid-column:1/-1}

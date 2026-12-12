@@ -16,9 +16,10 @@ Settings -> Pages -> Custom domain
 
 GitHub will tell you which DNS records to add at your domain registrar.
 
-## Files
-- index.html — homepage
-- style.css — page styling
-- assets/rock-n-reel-logo.png — logo pulled from your published Webflow page
-- favicon files — browser/tab and webclip icons
-- 404.html — same landing page, useful for GitHub Pages
+## Site files
+
+- `index.html`, `about.html`, `garage/index.html`, and `garage/v3-4-photoshoot-build.html` are the main pages.
+- `404.html` is the GitHub Pages error page, and `thanks/index.html` is the signup confirmation.
+- `launch.css` provides shared styling. `build-photos.css` and `build-photos.js` support the product photography and galleries.
+- `launch-nav.js` controls the responsive menu. `integrations.js` handles production analytics and the Kit signup.
+- `assets/` contains the site's photography, branding, and artwork. The favicon files and `site.webmanifest` provide browser and webclip icons.
